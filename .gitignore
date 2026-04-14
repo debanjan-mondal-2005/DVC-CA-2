@@ -1,0 +1,11 @@
+# Ignore virtual environments
+dvc_git_ca2/
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore outputs (optional)
+outputs/
