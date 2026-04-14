@@ -5,7 +5,6 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 rf_path = "outputs/models/random_forest_salary.pkl"
 lr_path = "outputs/models/linear_regression_salary.pkl"
 
-# Load best available model
 if os.path.exists(rf_path):
     model = joblib.load(rf_path)
     model_name = "Random Forest Regressor"
